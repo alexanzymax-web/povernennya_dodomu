@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Повернення додому</title>
+<meta name="claude:search" content="Інформаційний сайт про психологічне повернення військовослужбовців до цивільного життя. Містить план перших кроків, поради для тих, кого вдома ніхто не чекає, поради для рідних, техніки самодопомоги, сторінки про міфи щодо ветеранів і посттравматичне зростання, про пошук роботи після служби та опис дослідження. Виглядає як ілюстрований лендінг з дорогою до дому на світанку.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F6EFE4,#13201F);--ink:light-dark(#1B2726,#EEE7DC);--soft:light-dark(#4B5A58,#B9C4C1);--deep:#1E3A3A;--deep2:light-dark(#E9DFCF,#1A2D2C);--acc:#D95F34;--card:light-dark(#FFFBF5,#1B2E2D);--line:light-dark(#DDD0BC,#2E4644)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Manrope',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Unbounded','Arial Black',sans-serif;line-height:1.1;margin:0 0 .5em;font-weight:700}
+h2{font-size:clamp(26px,3.4vw,40px)}h3{font-size:19px;font-weight:500}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--acc)}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{font-size:19px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--acc);color:#fff}
+.btn.alt{background:transparent;color:inherit;border:2px solid currentColor}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#F6EFE4;padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav b{font-family:'Unbounded',sans-serif;font-weight:500;font-size:16px;margin-right:auto}
+nav .scroll{display:flex;gap:18px;overflow-x:auto}
+nav .scroll a{color:#F6EFE4;text-decoration:none;font-size:15px;white-space:nowrap;padding:8px 0}
+nav .scroll a:hover{color:#F4B48F}
+</style>
+<nav><div class="wrap"><b><a href="#home" style="color:inherit;text-decoration:none">Повернення додому</a></b><div class="scroll">
+<a href="#mify">Міфи і правда</a><a href="#robota">Робота після служби</a><a href="#kroky">Перші кроки</a><a href="#sam">Якщо ніхто не чекає</a><a href="#ridni">Для рідних</a><a href="#nakryvaye">Коли накриває</a><a href="#doslidzhennya">Дослідження</a><a href="#resursy">Ресурси</a>
+</div></div></nav>
+
+<style>
+.hero{background:var(--deep);color:#F6EFE4;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:stretch;min-height:min(640px,86vh)}
+.hero .txt{padding:clamp(32px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(36px,5.2vw,64px);color:#F6EFE4}
+.hero p{color:#C9D6D3;font-size:19px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.hero svg{width:100%;height:100%;display:block;min-height:320px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.hero svg{min-height:260px;max-height:360px}}
+</style>
+<div id="p-home"><header class="hero">
+<div class="txt">
+<h1>Повернення додому</h1>
+<p>Психологічна підтримка військовослужбовців на шляху до цивільного життя — для тих, на кого чекають удома, і для тих, кого ніхто не чекає.</p>
+<div class="cta"><a class="btn" href="#kroky">План перших кроків</a><a class="btn alt" href="#doslidzhennya">Про дослідження</a></div>
+</div>
+<svg viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Дорога на світанку веде через пагорби до будинку зі світлом у вікні">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D5452"/><stop offset=".55" stop-color="#E9A27C"/><stop offset="1" stop-color="#F6D3AE"/></linearGradient>
+<linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7C9A2"/><stop offset="1" stop-color="#C9A27A"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF3D9"/><stop offset="1" stop-color="#F7C58F" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="640" fill="url(#sky)"/>
+<circle cx="560" cy="330" r="170" fill="url(#sun)"/>
+<circle cx="560" cy="330" r="62" fill="#FFF1D6"/>
+<path d="M0 360 C140 300 260 330 380 300 C520 265 640 300 800 280 L800 640 L0 640Z" fill="#7E9C8C" opacity=".55"/>
+<path d="M0 410 C160 360 300 400 430 370 C580 335 690 370 800 350 L800 640 L0 640Z" fill="#567B6C"/>
+<path d="M0 470 C180 430 330 470 480 440 C620 412 720 440 800 430 L800 640 L0 640Z" fill="#33584E"/>
+<g transform="translate(468 352)">
+<path d="M0 34 L46 0 L92 34Z" fill="#7A3B27"/><path d="M46 0 L92 34 L80 34 L46 9Z" fill="#5E2C1D"/>
+<rect x="8" y="33" width="76" height="52" fill="#EADBC6"/><rect x="58" y="33" width="26" height="52" fill="#D2BFA6"/>
+<rect x="18" y="47" width="18" height="16" fill="#FFD27A"/><rect x="18" y="47" width="18" height="16" fill="#FFE9B0" opacity=".6"/>
+<rect x="50" y="56" width="16" height="29" fill="#5E2C1D"/>
+<ellipse cx="46" cy="86" rx="58" ry="7" fill="#24423A" opacity=".5"/>
+</g>
+<path d="M300 640 C330 560 420 520 470 470 C500 440 505 445 515 438 L525 440 C520 452 500 470 470 505 C430 560 470 600 520 640Z" fill="url(#road)"/>
+<path d="M0 560 C200 520 360 560 520 530 C660 505 740 530 800 520 L800 640 L0 640Z" fill="#22403A"/>
+<g transform="translate(410 548)">
+<ellipse cx="14" cy="64" rx="26" ry="5" fill="#17302B" opacity=".6"/>
+<rect x="6" y="18" width="18" height="30" rx="6" fill="#4D5B3E"/>
+<rect x="-2" y="20" width="12" height="22" rx="4" fill="#3B4730"/>
+<rect x="8" y="46" width="6" height="18" fill="#2E3A28"/><rect x="16" y="46" width="6" height="18" fill="#2E3A28"/>
+<circle cx="15" cy="10" r="8" fill="#C99877"/>
+</g>
+</svg>
+</header>
+
+<style>
+.fears{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:24px}
+.fears div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.fears b{display:block;font-size:17px;margin-bottom:4px}
+.fears span{color:var(--soft);font-size:15px}
+</style>
+<section class="band" id="pro"><div class="wrap">
+<h2>Повертатися страшно — і це нормально</h2>
+<p class="lead">Багато військових кажуть, що на службі їм зрозуміліше, ніж удома. Там є мета, побратими і своє місце. Страх перед поверненням — не слабкість, а природна реакція на велику зміну. Його можна назвати, зрозуміти і пройти.</p>
+<div class="fears" id="fears"></div>
+</div></section>
+
+<style>
+#kroky{background:var(--deep2)}
+.steps{display:grid;gap:0;margin-top:24px}
+.step{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step .when{font-family:'Unbounded',sans-serif;font-weight:500;color:var(--acc);font-size:16px}
+.step ul{margin:0;padding-left:20px}.step li{margin:4px 0}
+@media(max-width:600px){.step{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="band" id="kroky"><div class="wrap">
+<h2>План перших кроків після повернення</h2>
+<p class="lead">Не все одразу. Перші тижні — для відпочинку і найпростіших справ, великі рішення почекають.</p>
+<div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:20px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.list{margin:0;padding:0;list-style:none}
+.list li{padding:12px 0 12px 34px;border-bottom:1px solid var(--line);position:relative}
+.list li::before{content:"";position:absolute;left:0;top:19px;width:14px;height:14px;border-radius:50%;background:var(--acc)}
+.quote{background:var(--deep);color:#F6EFE4;border-radius:18px;padding:28px}
+.quote p{color:#DCE5E2;font-size:18px}
+.quote h3{color:#F6EFE4}
+</style>
+<section class="band" id="sam"><div class="wrap">
+<h2>Якщо тебе ніхто не чекає</h2>
+<div class="two">
+<div>
+<p class="lead">Повертатися в порожню квартиру важко. Але сім'я — не єдине джерело підтримки. Людям без сімейного оточення особливо важливо заздалегідь побудувати власну «мережу опори».</p>
+<ul class="list" id="alone"></ul>
+</div>
+<div class="quote">
+<h3>Вправа «Моя карта підтримки»</h3>
+<p>Намалюйте три кола. У центрі — ви. У першому колі — люди, яким можете подзвонити вночі. У другому — ті, з ким можна провести вечір. У третьому — місця і спільноти, куди можна прийти.</p>
+<p>Порожні кола — не вирок, а список того, що варто будувати першим.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+#ridni{background:var(--deep2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.cards div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.cards p{margin:0;color:var(--soft);font-size:16px}
+</style>
+<section class="band" id="ridni"><div class="wrap">
+<h2>Для рідних: він повернувся іншим</h2>
+<p class="lead">Сім'я теж змінилася за час розлуки. Зустріч — це не повернення «як було», а знайомство заново.</p>
+<div class="cards" id="family"></div>
+</div></section>
+
+<style>
+.help{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:20px}
+@media(max-width:760px){.help{grid-template-columns:1fr}}
+.alarm{background:var(--acc);color:#fff;border-radius:18px;padding:28px}
+.alarm h3{color:#fff}.alarm p{color:#fff}
+.alarm .num{font-family:'Unbounded',sans-serif;font-size:44px;line-height:1;margin:6px 0 14px}
+</style>
+<section class="band" id="nakryvaye"><div class="wrap">
+<h2>Коли накриває: гнів і тривога</h2>
+<div class="help">
+<div>
+<p class="lead">Після служби реакції бувають гострішими — це наслідок пережитого, а не «зіпсований характер». Ось що допомагає зупинитися.</p>
+<ul class="list" id="selfhelp"></ul>
+</div>
+<div class="alarm">
+<h3>Якщо є загроза життю</h3>
+<div class="num">112</div>
+<p>Єдиний номер екстреної допомоги в Україні. Швидка медична допомога — 103.</p>
+<p>Якщо реакції повторюються, заважають жити, з'являються думки про те, щоб нашкодити собі чи іншим, — звертайтеся до психолога або лікаря. Це професійна допомога, а не ознака слабкості.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+#doslidzhennya{background:var(--deep);color:#F6EFE4}
+#doslidzhennya h2,#doslidzhennya h3{color:#F6EFE4}
+#doslidzhennya p{color:#C9D6D3}
+.groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}
+.groups div{border:1px solid #3E5E5C;border-radius:16px;padding:22px}
+.groups .l{font-family:'Unbounded',sans-serif;font-size:34px;color:#F4B48F;line-height:1}
+@media(max-width:760px){.groups{grid-template-columns:1fr}}
+.note{font-size:14px;color:#9FB2AE}
+</style>
+<section class="band" id="doslidzhennya"><div class="wrap">
+<h2>Дослідження: психологічна готовність до повернення</h2>
+<p class="lead" style="color:#DCE5E2">Сайт створено в межах магістерської роботи «Психологічна готовність військовослужбовців до повернення в цивільне життя: страхи, ризики та роль сімейного оточення». Ми з'ясовуємо, чого бояться військові, коли думають про повернення, і як на це впливає сім'я або її відсутність.</p>
+<div class="groups">
+<div><div class="l">А</div><h3>Без сім'ї</h3><p>Військовослужбовці, яких удома ніхто не чекає.</p></div>
+<div><div class="l">Б</div><h3>Сім'я підтримує</h3><p>Близькі стосунки, на які можна спертися.</p></div>
+<div><div class="l">В</div><h3>Сім'я формально</h3><p>Стосунки є, але підтримки в них мало.</p></div>
+</div>
+<p>Опитування анонімне: ми не питаємо про підрозділ, посаду чи місце служби. Результати допоможуть психологам і ветеранським просторам підтримувати тих, кому найважче, ще до демобілізації.</p>
+<p class="note">Посилання на опитування з'явиться тут після погодження анкети з науковим керівником.</p>
+</div></section>
+
+<style>
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.res a{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;text-decoration:none;color:inherit}
+.res a:hover{border-color:var(--acc)}
+.res b{display:block;font-size:17px;margin-bottom:4px}.res span{color:var(--soft);font-size:15px}
+.res i{font-style:normal;color:var(--acc);font-size:14px;display:block;margin-top:10px}
+</style>
+<section class="band" id="resursy"><div class="wrap">
+<h2>Куди звернутися</h2>
+<p class="lead">Офіційні ресурси та ветеранські спільноти. Актуальні програми підтримки, виплати й послуги перевіряйте на їхніх сайтах.</p>
+<div class="res" id="res"></div>
+</div></section>
+
+</div>
+
+<style>
+.ph{background:var(--deep);color:#F6EFE4}
+.ph h1{font-size:clamp(34px,4.8vw,56px);color:#F6EFE4;max-width:18ch}
+.ph p{color:#C9D6D3;font-size:19px}
+.myths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.myth{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.myth .m{padding:16px 22px;background:var(--deep2);font-weight:700;font-size:17px}
+.myth .m span,.myth .t span{display:block;font-size:13px;font-weight:700;margin-bottom:2px}
+.myth .m span{color:var(--soft)}.myth .t span{color:var(--acc)}
+.myth .t{padding:16px 22px;color:var(--ink);font-size:16px}
+.grow{display:grid;gap:0;margin-top:20px}
+.grow div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line);align-items:start}
+.grow i{font-style:normal;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-family:'Unbounded',sans-serif}
+.grow b{display:block;font-size:18px}.grow span{color:var(--soft)}
+.skills{display:grid;gap:10px;margin-top:20px}
+.skills div{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.3fr);gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.skills b{font-size:16px}.skills em{font-style:normal;color:var(--acc);font-size:22px;text-align:center}.skills span{color:var(--soft);font-size:15px}
+@media(max-width:560px){.skills div{grid-template-columns:1fr}.skills em{display:none}}
+.tinted{background:var(--deep2)}
+</style>
+
+<div id="p-mify" hidden>
+<section class="band ph"><div class="wrap">
+<h1>Міфи і правда про повернення з війни</h1>
+<p>Чимало страхів перед поверненням живиться стереотипами — і в самих військових, і в тих, хто чекає вдома. Розберімо найпоширеніші.</p>
+</div></section>
+<section class="band"><div class="wrap"><div class="myths" id="myths"></div></div></section>
+<section class="band tinted"><div class="wrap">
+<h2>Війна може не лише ранити, а й зміцнити</h2>
+<p class="lead">Психологи Річард Тедескі та Лоуренс Калхун описали явище посттравматичного зростання: після важкого досвіду багато людей помічають у собі позитивні зміни. Це не заперечує болю, а йде поруч із ним. Дослідники виділяють п'ять сфер такого зростання.</p>
+<div class="grow" id="grow"></div>
+<p style="margin-top:20px;color:var(--soft)">Зростання не настає саме собою і не є обов'язком. Але воно частіше трапляється там, де людина має з ким говорити про пережите і не залишається наодинці.</p>
+</div></section>
+</div>
+
+<div id="p-robota" hidden>
+<section class="band ph"><div class="wrap">
+<h1>Робота після служби: досвід, який має ціну</h1>
+<p>Страх «я нічого не вмію, крім війни» — один із найчастіших. Насправді служба дає навички, за якими роботодавці шукають людей роками. Їх треба лише «перекласти» цивільною мовою.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>Перекладач навичок</h2>
+<p class="lead">Ліворуч — що ви робили на службі, праворуч — як це звучить у резюме.</p>
+<div class="skills" id="skills"></div>
+</div></section>
+<section class="band tinted"><div class="wrap">
+<h2>Пошук роботи крок за кроком</h2>
+<div class="steps" id="jobsteps"></div>
+</div></section>
+<section class="band"><div class="wrap two">
+<div>
+<h2>Перша робота — не назавжди</h2>
+<p>Перша цивільна робота часто стає «перехідною»: вона повертає ритм, дає дохід і людей поруч. Не варто чекати ідеальної посади, щоб почати. Так само не варто триматися за місце, яке виснажує, лише через страх змін.</p>
+<p>Інженер, водій, медик, зв'язківець, логіст — багато військових спеціальностей мають прямі цивільні відповідники. А дехто після служби обирає нову професію: навчання — теж законний спосіб повернення.</p>
+</div>
+<div class="quote">
+<h3>Допомагати іншим — теж робота</h3>
+<p>Ветерани, які пройшли свій шлях повернення, найкраще розуміють тих, хто тільки повертається. Підтримка «рівний — рівному» у ветеранських просторах, волонтерство, навчання на психолога чи соціального працівника — це спосіб перетворити власний досвід на допомогу.</p>
+<p>Саме з такого бажання і виріс цей проєкт.</p>
+</div>
+</div></section>
+</div>
+
+<style>
+footer{background:#132726;color:#A9BAB7;padding:28px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+footer b{color:#F6EFE4;font-family:'Unbounded',sans-serif;font-weight:500}
+</style>
+<footer><div class="wrap"><span><b>Повернення додому</b> · проєкт магістерської роботи з психології</span><span>Матеріали сайту не замінюють консультацію фахівця</span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fears=[["Непотрібність","«Вдома мене ніхто не чекає»"],["Нерозуміння","«Цивільні мене не зрозуміють, я вже інший»"],["Втрата сенсу","«Тут я знаю, навіщо живу, а там?»"],["Робота і гроші","«Не знаю, з чого почати»"],["Стосунки","«Чи прийме мене сім'я, чи зможу її створити»"],["Власні реакції","«Чи зможу я стримати гнів серед людей»"]];
+document.getElementById('fears').innerHTML=fears.map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+const steps=[["Перший тиждень",["Відпочинок і сон — без великих рішень","Простий режим дня: прокидатися й лягати в один час","Щодня — хоча б одна розмова з людиною"]],["Перший місяць",["Документи: статус, виплати, послуги — на сайті Мінветеранів","Фізична активність кілька разів на тиждень","Знайти найближчий ветеранський простір або спільноту"]],["Другий–третій місяць",["Подумати про роботу чи навчання: які навички зі служби знадобляться","Відновити або завести 2–3 регулярні соціальні контакти","Якщо важко — звернутися до психолога, не чекаючи кризи"]]];
+document.getElementById('steps').innerHTML=steps.map(([w,l])=>`<div class="step"><div class="when">${esc(w)}</div><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+const alone=["Підтримуйте зв'язок із побратимами після служби — домовтеся про регулярні дзвінки чи зустрічі","Знайдіть ветеранську спільноту: там вас зрозуміють без пояснень","Нові знайомства — через спорт, волонтерство, навчання","Облаштуйте житло так, щоб туди хотілося повертатися","Плануйте вихідні заздалегідь: порожні дні найважчі"];
+document.getElementById('alone').innerHTML=alone.map(x=>`<li>${esc(x)}</li>`).join('');
+const fam=[["Зміни — нормальні","Людина пройшла війну. Не чекайте, що все стане «як раніше» одразу."],["Не тисніть розпитуваннями","Дайте зрозуміти, що готові слухати, коли він захоче говорити."],["Повертайте ролі поступово","Обов'язки в сім'ї варто розподілити заново, разом і без поспіху."],["Тиша і рутина","Спокійна обстановка й передбачуваний розпорядок допомагають більше, ніж свята."],["Дбайте і про себе","Рідні теж виснажені. Ваша підтримка можлива, лише якщо ви маєте сили."],["Коли до фахівця","Агресія, зловживання алкоголем, повна ізоляція — привід звернутися до психолога разом."]];
+document.getElementById('family').innerHTML=fam.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+const sh=["Розпізнайте ранні сигнали: напруга в тілі, стиснуті кулаки, прискорене дихання","Пауза: вийти, повільно подихати — вдих на 4, видих на 6","Фізичне навантаження замість вибуху: прогулянка, турнік, біг","Алкоголь не допомагає, а посилює реакції","Поговоріть із побратимом, який розуміє"];
+document.getElementById('selfhelp').innerHTML=sh.map(x=>`<li>${esc(x)}</li>`).join('');
+const res=[["Міністерство у справах ветеранів України","Статус, виплати, державні програми підтримки","https://mva.gov.ua","mva.gov.ua"],["Український ветеранський фонд","Гранти, підтримка ветеранського бізнесу та ініціатив","https://veteranfund.com.ua","veteranfund.com.ua"],["Veteran Hub","Ветеранський простір: консультації, спільнота, підтримка","https://veteranhub.com.ua","veteranhub.com.ua"]];
+const myths=[["Усі, хто пройшов війну, мають ПТСР","Більшість людей після травматичних подій не розвивають посттравматичного стресового розладу. Тривога, поганий сон, напруга в перші місяці — природні реакції, які часто слабшають із часом і за підтримки."],["Ветерани небезпечні й агресивні","Це стереотип, що заважає людям повертатися. Переважна більшість ветеранів живе звичайним мирним життям. Гнів буває, але це реакція, якою можна навчитися керувати."],["Звернутися до психолога — ознака слабкості","Психологічна допомога — така ж нормальна, як перев'язка рани. Звернутися вчасно — рішення сильної людини, яка дбає про себе і близьких."],["Час усе вилікує","Час допомагає, але не завжди сам. Те, що замовчується роками, може проявитися пізніше. Розмова, підтримка і, за потреби, фахівець пришвидшують відновлення."],["Рідні мають усе зрозуміти без слів","Рідні не можуть знати, що ви пережили. Короткі чесні слова — «мені зараз важко, дай мені час» — зберігають стосунки краще за мовчання."],["Без сім'ї не впоратися","Підтримка — це не лише сім'я. Побратими, друзі, ветеранська спільнота, наставник, психолог — усе це опора, яку можна свідомо будувати."],["Військовий досвід не потрібен у цивільному житті","Відповідальність, робота в команді, рішення під тиском, технічні навички — те, що цінують роботодавці. Детальніше — на сторінці «Робота після служби»."]];
+document.getElementById('myths').innerHTML=myths.map(([m,t])=>`<div class="myth"><div class="m"><span>Міф</span>${esc(m)}</div><div class="t"><span>Правда</span>${esc(t)}</div></div>`).join('');
+const grow=[["Цінування життя","Прості речі — ранок, тиша, кава, близькі — набувають нової ваги."],["Глибші стосунки","Стає зрозуміло, хто справді поруч; з'являється більше співчуття до інших."],["Нові можливості","Людина відкриває нові цілі, професії, напрями, про які раніше не думала."],["Особиста сила","«Якщо я пройшов це, то впораюся і з іншим»."],["Світогляд і сенс","Переосмислення того, що в житті головне, нові відповіді на питання «навіщо»."]];
+document.getElementById('grow').innerHTML=grow.map(([b,s],i)=>`<div><i>${i+1}</i><p style="margin:0"><b>${esc(b)}</b><span>${esc(s)}</span></p></div>`).join('');
+const skills=[["Командир відділення, групи","Керівництво командою, відповідальність за людей і результат"],["Виконання завдань в умовах загрози","Ухвалення рішень під тиском і в стислі терміни"],["Забезпечення, логістика","Планування ресурсів, облік, організація постачання"],["Ремонт техніки, зв'язок, дрони","Технічна експертиза, робота з обладнанням і системами"],["Тактична медицина","Надання першої допомоги, дії в кризових ситуаціях"],["Навчання новобранців","Наставництво, навчання дорослих, передача досвіду"]];
+document.getElementById('skills').innerHTML=skills.map(([a,b])=>`<div><b>${esc(a)}</b><em>→</em><span>${esc(b)}</span></div>`).join('');
+const job=[["Подумати",["Що з досвіду служби мені подобалося робити?","Чого я точно більше не хочу?","Яким я бачу свій звичайний робочий день?"]],["Підготувати",["Резюме цивільною мовою — без військових абревіатур","Список досягнень із конкретними результатами","Документи про освіту, курси, посвідчення"]],["Шукати",["Ветеранські програми працевлаштування і перекваліфікації — на сайтах Мінветеранів і ветеранських просторів","Знайомі й побратими, які вже працюють у цивільному житті","Відкриті вакансії: подаватися навіть без «ідеального» збігу"]]];
+document.getElementById('jobsteps').innerHTML=job.map(([w,l])=>`<div class="step"><div class="when">${esc(w)}</div><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+const pages=['mify','robota'];
+const route=()=>{const h=location.hash.slice(1);const pg=pages.includes(h)?h:'home';
+for(const id of ['home',...pages])document.getElementById('p-'+id).hidden=id!==pg;
+if(pg!=='home'||h==='home'||!h)window.scrollTo(0,0);else{const el=document.getElementById(h);if(el)el.scrollIntoView();}};
+window.addEventListener('hashchange',route);route();
+document.getElementById('res').innerHTML=res.map(([b,s,u,d])=>`<a href="${esc(u)}"><b>${esc(b)}</b><span>${esc(s)}</span><i>${esc(d)} ↗</i></a>`).join('');
+}
+</script>
+</body>
+</html>
